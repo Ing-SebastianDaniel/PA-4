@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pochocha /Contactos</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="shortcut icon" href="IMG/favicon.contactos.jpg" type="image/x-icon">
+</head>
+<body>
+<header id="header-principal">
+        <h1 class="logo-sitio">Pochocha Instrumentos</h1>
+        <nav class="menu-navegacion">
+            <ul>
+                <li><a href="index.html"><i class="fa-regular fa-heart"></i> INICIO</a></li>
+                <li><a href="Nosotros.html"><i class="fa-solid fa-users"></i>NOSOTROS</a></li>
+                <li><a href="blog.html"><i class="fa-solid fa-pen"></i> BLOG</a></li>
+                <li><a href="Galeria.html"><i class="fa-regular fa-image"></i> GALERIA</a></li>
+                <li><a href="Videos.html"><i class="fa-solid fa-video"></i> VIDEOS</a></li>
+                <li><a href="promociones.html"><i class="fa-solid fa-gift"></i>PROMOCIONES</a></li>
+                <li><a href="Combos.html"><i class="fa-solid fa-guitar"></i>COMBOS</a></li>
+                <li><a href="#" class="activo"><i class="fa-solid fa-address-book"></i>CONTACTOS</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main id="contacto-contenedor">
+        
+        <div class="contacto-flex">
+            
+            <section class="columna-info">
+                <h2 class="titulo-seccion">Información de Contacto</h2>
+                
+                <table class="tabla-contacto">
+                    <tr>
+                        <td class="celda-subtitulo">Dirección:</td>
+                        <td>
+                            Jr. Carabaya 552 - Lima Perú<br>
+                            Jr. Camaná 758 - Lima Perú
+                        </td>
+                    </tr>
+                    <tr>
+                        <td class="celda-subtitulo">Teléfonos:</td>
+                        <td>997 577 470 | 980 978 484 | (01) 5335242</td>
+                    </tr>
+                    <tr>
+                        <td class="celda-subtitulo">Email:</td>
+                        <td>contact@pochochainstruments.com</td>
+                    </tr>
+                </table>
+
+                <h2 class="titulo-seccion">Horario de Atención Presencial</h2>
+                
+                <table class="tabla-contacto">
+                    <tr>
+                        <td class="celda-subtitulo">Área de Ventas:</td>
+                        <td>De Lunes a Viernes de 8am a 6pm</td>
+                    </tr>
+                </table>
+
+                <div class="contenedor-imagen-decorativa">
+                    <img src="IMG/surprising_media-musician-7300353_1920_1200x900.jpg" alt="Guitarrista" class="imagen-decorativa">
+                </div>
+            </section>
+
+            <section class="columna-formulario">
+                <h2 class="titulo-seccion">Déjanos tu comentario</h2>
+                
+                <form id="formulario-contacto" action="#" method="POST">
+                    <div class="grupo-campo">
+                        <label for="nombre">Nombre y Apellido</label>
+                        <input type="text" id="nombre" name="nombre" class="campo-input">
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label for="celular">Celular*</label>
+                        <input type="tel" id="celular" name="celular" placeholder="999 999 999" required class="campo-input" maxlength="9">
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label for="correo">Correo electrónico*</label>
+                        <input type="email" id="correo" name="correo" placeholder="nombre@dominio.com" required class="campo-input">
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label for="ruc">RUC - Empresa (Opcional)</label>
+                        <input type="text" id="ruc" name="ruc" class="campo-input">
+                    </div>
+
+                    <div class="grupo-campo">
+                        <label for="mensaje">Mensaje</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Detalla tu experiencia a continuación como punto de inicio" class="campo-textarea"></textarea>
+                    </div>
+
+                    <button type="submit" id="boton-enviar">ENVIAR</button>
+                </form>
+            </section>
+
+        </div>
+
+        <section id="seccion-mapa">
+            <div class="contenedor-mapa">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.8335345719067!2d-77.0343354!3d-12.0480352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c8b67efc6b6d%3A0x6d9f783307f59453!2sJr.%20Carabaya%20552%2C%20Lima%2015001!5e0!3m2!1ses-419!2spe!4v1710000000000!5m2!1ses-419!2spe" 
+                    width="100%" 
+                    height="450" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </section>
+
+    </main>
+ <footer id="pie-pagina">
+        <p class="texto-redes">Síguenos en nuestras redes sociales:</p>
+        <div class="iconos-redes">
+            <a href="https://x.com/home" class="enlace-red"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://facebook.com" class="enlace-red"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://instagram.com" class="enlace-red"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://tiktok.com" class="enlace-red"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+</footer>
+</body>
+</html>

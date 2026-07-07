@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pochocha Instrumentos/ Promociones</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="shortcut icon" href="IMG/piano-keys-concepts-vector.jpg" type="image/x-icon">
+</head>
+<style>
+*{
+    margin:0;
+    padding:0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fcfcfc;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+</style>
+<body>
+        <header id="header-principal">
+        <h1 class="logo-sitio">Pochocha Instrumentos</h1>
+        <nav class="menu-navegacion">
+            <ul>
+                <li><a href="index.html"><i class="fa-regular fa-heart"></i> INICIO</a></li>
+                <li><a href="Nosotros.html"><i class="fa-solid fa-users"></i>NOSOTROS</a></li>
+                <li><a href="blog.html"><i class="fa-solid fa-pen"></i> BLOG</a></li>
+                <li><a href="Galeria.html"><i class="fa-regular fa-image"></i> GALERIA</a></li>
+                <li><a href="Videos.html"><i class="fa-solid fa-video"></i> VIDEOS</a></li>
+                <li><a href="#" class="activo"><i class="fa-solid fa-gift"></i>PROMOCIONES</a></li>
+                <li><a href="Combos.html"><i class="fa-solid fa-guitar"></i>COMBOS</a></li>
+                <li><a href="contactos.html"><i class="fa-solid fa-address-book"></i>CONTACTOS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+ <main>
+    <div class="caja-principal-promociones">
+        <div class="cabecera">
+            <h2>🙌🏻 Promociones Exclusivas</h2>
+            <p>Instrumentos al mejor precio. Válido mostrando esta pantalla en caja.</p>
+        </div>
+
+        <div class="banner">
+            <h3>¡20% de descuento en Guitarras!</h3>
+            <p>Disfruta la mejor calidad en instrumentos con nosotros.</p>
+            <button id="boton-cupon">Reclamar Cupón</button>
+        </div>
+    </div>
+
+    <script src="jquery/jquery-4.0.0.min.js"></script>
+    <script src="jquery/sweetalert2.all.min.js"></script>
+    
+    <script>
+        $(document).ready(function() {
+            $('#boton-cupon').on('click', function() {
+                Swal.fire({
+                    title: '¡Cupón Activado!',
+                    text: 'Muestra el código en caja: POCHOCHA-PEN-RHCP',
+                    icon: 'success',
+                    confirmButtonText: 'Vale',
+                    confirmButtonColor: '#6F4E37',
+                    customClass: {
+                        popup: 'alerta-estilo'
+                    }
+                });
+            });
+        });
+    </script>
+    </main>
+<footer id="pie-pagina">
+        <p class="texto-redes">Síguenos en nuestras redes sociales:</p>
+        <div class="iconos-redes">
+            <a href="https://x.com/home" class="enlace-red"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://facebook.com" class="enlace-red"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://instagram.com" class="enlace-red"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://tiktok.com" class="enlace-red"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+</footer>
+    
+</body>
+</html>
